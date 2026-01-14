@@ -1,0 +1,308 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+  background-color: aliceblue;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+  height: 64px;
+  box-sizing: border-box;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 230px;
+}
+.menu-btn {
+  width: 48px;
+  height: 48px;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+.menu-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+.header-middle {
+  flex: 1;
+  max-width: 720px;
+}
+.search-bar {
+  background-color: azure;
+  border-radius: 25px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  max-width: 720px;
+}
+.search-bar input {
+  border: none;
+  background: none;
+  height: 32px;
+  flex: 1;
+  font-size: 16px;
+  outline: none;
+  padding: 0 8px;
+}
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+.icon-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 230px;
+  justify-content: flex-end;
+}
+.avatar img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.main-body {
+  display: flex;
+  height: calc(100vh - 64px);
+}
+.sidebar {
+  width: 256px;
+  display: flex;
+  flex-direction: column;
+  padding-right: 16px;
+}
+.compose-wraper {
+  width: 140px;
+  height: 50px;
+  background-color: gainsboro;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  margin: 8 0 16px 18px;
+  font-weight: 500;
+  font-size: 14px;
+}
+.compose-wraper img {
+    width: 24px;
+    height: 24px;
+}
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 8px 16px;
+    border-radius: 0 24px 24px 0;
+    cursor: pointer;
+}
+.nav-item img {
+    width: 24px;
+    height: 24px;
+    opacity: 0.8;
+}
+.nav-item-count {
+    margin-top: auto;
+    margin-left: auto;
+    font-size: 12px;
+    font-weight: 500;
+}
+.labels-section {
+    margin-top: 12px;
+    padding: 0 26px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.Yarlik {
+    font-size: 16px;
+    font-weight: 550;
+    color: black;
+}
+.main-content {
+    flex: 1;
+    background-color: white;
+    border-radius: 16px;
+    margin-right: 16px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+.toolbar {
+    height: 48px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    gap: 8px;
+    justify-content: space-between;
+}
+.toolbar-left,
+.toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.toolbar img {
+    width: 24px;
+    height: 24px;
+    padding: 2px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.select-all-checkbox {
+    width: 16px;
+    height: 16px;
+    margin: 3px;
+    
+}
+.scrollbar-content {
+    overflow-y: auto;
+}
+.warning-banner {
+    background-color: rgba(255, 0, 0, 0.637);
+    padding: 12px 16px;
+    margin: 8px 0;
+    border-radius: 8px;
+}
+.warning-logo {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+.warning-logo img {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+}
+.warning-banner h3 {
+    margin: 8px 0 4px 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+.tabs {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+}
+.tab {
+    padding: 0px 16px;
+    cursor: pointer;
+    flex: 1;
+    height: 56px;
+    align-items: center;
+    font-size: 16px;
+}
+.tab-active {
+    border-bottom: 3px solid blue;
+    font-weight: 600;
+}
+.tab img {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+}
+.email-list {
+    display: flex;
+    flex-direction: column;
+}
+.email {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+    font-size: 14px;
+}
+.email.unread {
+    background-color: white;
+    font-weight: 600;
+}
+.email-checkbox {
+    width: 16px;
+    height: 16px;
+    margin-right: 12px;
+}
+.email-sender {
+    width: 150px;
+    margin-right: 16px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.email-subject {
+    flex: 1;
+    margin-right: 16px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.email-snippet {
+    flex: 2;
+    color: gray;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+email-timestamp {
+    width: 100px;
+    text-align: right;
+    color: gray;
+}
+.email:hover {
+    background-color: #f9f9f9;
+}
+.addons-bar {
+    width: 56px;
+    border-left: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 12px;
+}
+.addon-item {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+addon-item:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+.addon-item img {
+    width: 24px;
+    height: 24px;
+}
+.sepparator {
+    width: 20px;
+    height: 1px;
+    background-color: darkgray;
+    margin: 12px 0;
+}
